@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Prumysl - Détails Produit</title>
+    <meta name="description" content="Découvrez notre gamme de produits technologiques.">
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <audio id="sfx-hover" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-click" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="navbar">
+        <nav class="menu-bar">
+            <a href="index.html" class="logo-wrapper"><span class="accent-green">PRUM</span>YSL</a>
+            <div class="nav-center">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="index.html#shop" class="nav-link">Équipement</a>
+            </div>
+            <a href="index.html" class="navbar__btn">Retour</a>
+        </nav>
+    </header>
+
+    <div class="product-subnav">
+        <div class="subnav-content">
+            <span id="subnav-title" class="subnav-title">...</span>
+            <div class="subnav-links">
+                <a href="#overview">Aperçu</a>
+                <a href="#specs">Tech</a>
+                <a href="#buy-section" class="subnav-buy-btn">Commander</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-content no-padding-top">
+        
+        <section id="overview" class="p-hero-section">
+            <div class="p-hero-content fade-on-scroll">
+                <span class="p-tag" id="p-tag">Série Tactique</span>
+                <h1 id="p-title">Équipement Prumysl</h1>
+                <p id="p-hero-desc">...</p>
+            </div>
+            <div class="p-hero-image-container fade-on-scroll delay-1">
+                <img id="p-main-img" src="" alt="Produit" loading="lazy" fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="p-story-section">
+            <div class="story-container">
+                <h2 class="fade-on-scroll">Performance.<br><span class="text-gradient">Au delà des normes.</span></h2>
+                <p class="story-text fade-on-scroll">
+                    Conçu pour résister aux environnements les plus hostiles. 
+                    Une ingénierie de précision qui allie durabilité extrême et élégance intemporelle.
+                </p>
+            </div>
+        </section>
+
+        <section id="specs" class="p-specs-section">
+            <div class="section-header">
+                <h2>Technologie. <span style="color:#59595e">En détail.</span></h2>
+            </div>
+            <div class="feature-grid" id="dynamic-specs-grid"></div>
+        </section>
+
+        <section id="buy-section" class="p-buy-section">
+            <div class="buy-container">
+                <div class="buy-gallery">
+                    <div class="buy-image-wrapper">
+                        <img id="buy-img-preview" src="" alt="Preview">
+                    </div>
+                </div>
+
+                <div class="buy-config">
+                    <span class="config-tag">Finaliser la commande</span>
+                    <h2 id="buy-title">...</h2>
+                    <div class="p-price" id="p-price">-- €</div>
+                    
+                    <div id="stock-indicator" style="font-size: 0.85rem; color: #e66e26; font-weight: 600; margin-top: 5px; display: flex; align-items: center; gap: 6px;">
+                        <span style="width: 8px; height: 8px; background: #e66e26; border-radius: 50%; display: inline-block; animation: pulse 2s infinite;"></span>
+                        Forte demande : Plus que 3 exemplaires en stock.
+                    </div>
+
+                    <div class="config-block">
+                        <span class="selector-label">Finition</span>
+                        <div class="color-options"></div>
+                        <span id="color-name" style="font-size: 13px; color:#666; margin-top:8px; display:block;">Standard</span>
+                    </div>
+
+                    <div class="config-block">
+                        <span class="selector-label">Quantité</span>
+                        <div class="qty-selector large">
+                            <button class="qty-btn" onclick="updateQty(-1)">-</button>
+                            <input type="number" id="qty-input" value="1" min="1" readonly>
+                            <button class="qty-btn" onclick="updateQty(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="cod-form-wrapper">
+                        <h3 class="cod-title">Livraison & Paiement</h3>
+                        
+                        <div class="micro-reviews">
+                            <span style="color: #ffb400;">★★★★★</span> <b>4.9/5</b> (1,240 avis vérifiés)
+                            <p style="margin-top:4px; color:#555;">"Matériel incroyable pour le bivouac. La vision de nuit est bluffante." - Thomas D.</p>
+                        </div>
+
+                        <form id="cod-form">
+                            <div class="form-group">
+                                <label for="name" style="color:#59595e; text-transform:uppercase; font-size:0.7rem; letter-spacing:1px;">Identité de l'Opérateur</label>
+                                <input type="text" id="name" name="name" placeholder="Nom de code ou Réel" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="city" style="color:#59595e; text-transform:uppercase; font-size:0.7rem; letter-spacing:1px;">Zone de Déploiement</label>
+                                <input type="text" id="city" name="city" placeholder="Ex: Secteur Alpin" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Numéro de téléphone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="06 00 00 00 00" required pattern="[0-9\s\+\-]{10,15}">
+                            </div>
+
+                            <button type="submit" class="action-btn big">Sécuriser mon équipement</button>
+                        </form>
+                        <p class="shipping-note">Expédition Prioritaire 24h.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="page-wrapper">
+            <div class="footer-bottom"><p>© 2024 Prumysl Inc.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

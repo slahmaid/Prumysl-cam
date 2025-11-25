@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Prumysl - L'Énergie de l'Exploration. Équipement solaire tactique.">
+    <title>Prumysl Expedition</title>
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <audio id="sfx-hover" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-click" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="navbar">
+        <nav class="menu-bar">
+            <a href="index.html" class="logo-wrapper"><span class="accent-green">PRUM</span>YSL</a>
+            <div class="nav-center">
+                <div class="dropdown-parent">
+                    <a href="#shop" class="nav-link">Équipement <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    <div class="dropdown-menu">
+                        <a href="product.html?id=1" class="dropdown-item">Série AERO <span>Best-Seller</span></a>
+                        <a href="product.html?id=2" class="dropdown-item">Série TITAN <span>Pro</span></a>
+                        <a href="product.html?id=4" class="dropdown-item">Série APEX <span>Elite</span></a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">Expéditions</a>
+                <a href="#" class="nav-link">Business</a>
+                <a href="#" class="nav-link">Support</a>
+            </div>
+            <a href="product.html?id=1" class="navbar__btn">Commander</a>
+        </nav>
+    </header>
+
+    <div class="page-content page-wrapper">
+        
+        <div class="hero-container">
+            <div class="hero-slider" data-carousel>
+                <div class="carousel-cell" style="background-image:url(https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?q=80&w=2000&auto=format&fit=crop);">
+                    <div class="hero-text-wrapper">
+                        <div class="hero-content-anim">
+                            <span class="hero-tag">Série AERO</span>
+                            <h2>Ne Revenez<br>Jamais.</h2>
+                            <a href="product.html?id=1" class="hero-btn">L'Indépendance commence ici</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-cell" style="background-image:url(https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2000&auto=format&fit=crop);">
+                    <div class="hero-text-wrapper">
+                        <div class="hero-content-anim">
+                            <span class="hero-tag">Édition TITAN</span>
+                            <h2>L'Obscurité<br>Est Votre Alliée.</h2>
+                            <a href="product.html?id=2" class="hero-btn">Sécuriser votre équipement</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="trust-bar">
+            <div class="trust-item">
+                <strong>30 Jours d'Essai</strong>
+                <span>Satisfait ou Remboursé</span>
+            </div>
+            <div class="trust-item">
+                <strong>Garantie 5 Ans</strong>
+                <span>Sur panneaux solaires</span>
+            </div>
+            <div class="trust-item">
+                <strong>Expédition 24h</strong>
+                <span>Depuis la France</span>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>L'Essentiel. <span style="color:#59595e">Prêt à partir.</span></h2>
+        </div>
+        
+        <div id="shop" class="grid-wrapper">
+            <a href="product.html?id=1" class="card-item">
+                <span class="tag-new">Best-Seller</span>
+                <div class="card-image">
+                    <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/mac-card-40-macbook-air-202110?wid=600&hei=500&fmt=p-jpg" alt="Prumysl AERO" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">Prumysl AERO</h3>
+                    <p class="card-desc">Silence absolu.</p>
+                    <div class="price">699 €</div>
+                    <div class="card-cta">Sécuriser</div>
+                </div>
+            </a>
+            <a href="product.html?id=2" class="card-item">
+                <span class="tag-new" style="background:#bf4800;">Rare</span>
+                <div class="card-image">
+                    <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/mac-card-40-macbook-pro-13-202110_GEO_GB?wid=600&hei=500&fmt=p-jpg" alt="Prumysl TITAN" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">Prumysl TITAN</h3>
+                    <p class="card-desc">Vision nocturne LiDAR.</p>
+                    <div class="price">1199 €</div>
+                    <div class="card-cta">Sécuriser</div>
+                </div>
+            </a>
+            <a href="product.html?id=3" class="card-item">
+                <div class="card-image">
+                    <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/mac-card-40-macbook-pro-14-202110?wid=600&hei=500&fmt=p-jpg" alt="Solar CORE" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">Solar CORE</h3>
+                    <p class="card-desc">Centrale 100W portable.</p>
+                    <div class="price">399 €</div>
+                    <div class="card-cta">Ajouter au panier</div>
+                </div>
+            </a>
+            <a href="product.html?id=4" class="card-item">
+                <span class="tag-new" style="color:var(--accent-color); background:#fff;">Pro Only</span>
+                <div class="card-image">
+                    <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/mac-card-40-macbook-pro-16-202110?wid=600&hei=500&fmt=p-jpg" alt="Prumysl APEX" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3 class="card-title">Prumysl APEX</h3>
+                    <p class="card-desc">Connexion Satellite.</p>
+                    <div class="price">1599 €</div>
+                    <div class="card-cta">Sécuriser</div>
+                </div>
+            </a>
+        </div>
+
+        <div class="section-header">
+            <h2>Performance. <span style="color:#59595e">Au delà des normes.</span></h2>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card large" style="background-image: url('https://images.unsplash.com/photo-1534224039826-c7a0eda0e6b3?q=80&w=1200&auto=format&fit=crop');">
+                <div class="feature-content dark">
+                    <h3>Autonomie Infinie.</h3>
+                    <p>Technologie MicroLens™ pour une efficacité solaire record.</p>
+                </div>
+            </div>
+            <div class="feature-card small">
+                <div class="feature-content">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"/></svg>
+                    <h3>5G Global</h3>
+                    <p>Restez connecté partout.</p>
+                </div>
+            </div>
+            <div class="feature-card small">
+                <div class="feature-content">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E8B57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.74 5.88-5.74 5.88-5.74-5.88L12 2.69zM2 22h20"/></svg>
+                    <h3>IP68</h3>
+                    <p>Submersible & Blindé.</p>
+                </div>
+            </div>
+            <div class="feature-card medium" style="background-color: #1d1d1f; color: white;">
+                <div class="feature-content">
+                    <h3 style="background: linear-gradient(90deg, #ff9a9e 0%, #fecfef 99%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Night Vision Pro</h3>
+                    <p style="color: #a1a1a6;">Voyez l'invisible dans l'obscurité totale avec le capteur LiDAR.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-product">
+            <div class="fp-content">
+                <span class="fp-tag">Lithium+</span>
+                <h3>Piles Rechargeables <br>Ultra-Capacité.</h3>
+                <p>Ne soyez jamais à court d'énergie. Une seule charge dure des mois. Rechargez en quelques minutes.</p>
+                <a href="product.html?id=5" class="fp-btn">Acheter le Pack</a>
+            </div>
+            <div class="fp-image" style="background-image: url('https://images.unsplash.com/photo-1619429027468-1263b0225a9f?q=80&w=1000&auto=format&fit=crop');"></div>
+        </div>
+
+        <div class="cta-section" style="background: #000; border: 1px solid #333; margin-top: 80px;">
+            <div class="cta-content">
+                <span style="color: #e66e26; font-family: monospace; letter-spacing: 2px; font-size: 0.7rem;">// MANIFESTE OPÉRATIONNEL</span>
+                <h3 style="font-size: 2rem; margin-top: 10px;">Le Réseau est Fragile. <br>Vous ne l'êtes pas.</h3>
+                <p style="color: #888; margin-bottom: 30px; font-family: 'Inter', sans-serif;">
+                    La civilisation est un bail, pas une garantie. Quand les lumières s'éteignent, seuls ceux qui produisent leur propre énergie restent libres.
+                    <br><br>
+                    Rejoignez la résistance.
+                </p>
+                <form class="cta-form">
+                    <input type="email" placeholder="Canal sécurisé (Email)" required style="border-bottom: 1px solid #555;">
+                    <button type="submit" class="cta-btn" style="background: #fff; color: #000;">Initier</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Rapports de Terrain. <span style="color:#59595e">Données classifiées.</span></h2>
+            <p style="max-width: 600px; margin: 10px auto; color: #666;">
+                Intelligence collectée par nos opérateurs sur le terrain. 
+                <a href="#submit-report" class="link-action" onclick="toggleReportForm()" style="color: #2E8B57; font-weight: 600; text-decoration: underline; cursor: pointer;">Soumettre un rapport</a>
+            </p>
+        </div>
+
+        <div id="report-form-container" class="report-form-hidden">
+            <div class="dossier-file">
+                <div class="dossier-header">
+                    <span>// TRANSMISSION SÉCURISÉE</span>
+                    <button onclick="toggleReportForm()" style="background:none; border:none; color:#555; cursor:pointer; font-size:1.2rem;">✕</button>
+                </div>
+                <form id="field-report-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Nom de code</label>
+                            <input type="text" id="report-name" placeholder="Ex: Agent K." required>
+                        </div>
+                        <div class="form-group">
+                            <label>Localisation</label>
+                            <input type="text" id="report-loc" placeholder="Ex: Alpes Suisses, Zone 4" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Preuve Visuelle (Photo)</label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="report-img" accept="image/*" required>
+                            <span id="file-label">Choisir un fichier crypté...</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Rapport de Mission</label>
+                        <textarea id="report-desc" rows="3" placeholder="Description..." required style="width:100%; padding:10px; border:1px solid #d2d2d7; border-radius:8px;"></textarea>
+                    </div>
+                    <button type="submit" class="action-btn big" style="background-color: #1d1d1f; color: white;">Transmettre</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="field-reports-grid" id="reports-grid">
+            <div class="report-card">
+                <div class="report-status">VÉRIFIÉ</div>
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=600" alt="Iceland" class="report-img">
+                <div class="report-body">
+                    <div class="report-meta">
+                        <span>OP: @alex_explorer</span>
+                        <span>LOC: ISLANDE</span>
+                    </div>
+                    <p class="report-text">"Température -15°C. Performance nominale."</p>
+                    <div class="report-footer">
+                        <span>MATÉRIEL: PRUMYSL APEX</span>
+                        <span>DATE: 12.04.24</span>
+                    </div>
+                </div>
+            </div>
+            <div class="report-card">
+                <div class="report-status">CLASSIFIÉ</div>
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=600" alt="Swiss Alps" class="report-img">
+                <div class="report-body">
+                    <div class="report-meta">
+                        <span>OP: @tom_nomad</span>
+                        <span>LOC: ALPES SUISSES</span>
+                    </div>
+                    <p class="report-text">"La vision nocturne du TITAN est un avantage tactique."</p>
+                    <div class="report-footer">
+                        <span>MATÉRIEL: PRUMYSL TITAN</span>
+                        <span>DATE: 08.02.24</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="site-footer">
+            <div class="page-wrapper">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">PRUMYSL</div>
+                        <p class="footer-desc">Technologie solaire tactique.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Produits</h4>
+                        <a href="product.html?id=1">AERO</a><a href="product.html?id=2">TITAN</a><a href="product.html?id=4">APEX</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Garantie</a><a href="#">Retours</a><a href="#">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Société</h4>
+                        <a href="#">À propos</a><a href="#">Carrières</a><a href="#">Investisseurs</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2024 Prumysl Inc.</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
